@@ -1,0 +1,112 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.ceiling_fan",
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "states": {
+        "furnideco:is_on": [
+          0,
+          1
+        ]
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:ceiling_fan": {},
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "down"
+            ]
+          }
+        ]
+      },
+      "minecraft:map_color": "#937131",
+      "minecraft:loot": "loot_tables/block/rustic/ceiling_fan.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 30
+      },
+      "minecraft:geometry": "geometry.rustic.ceiling_fan",
+      "minecraft:selection_box": {
+        "origin": [
+          -4,
+          2,
+          -4
+        ],
+        "size": [
+          8,
+          14,
+          8
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -4,
+          2,
+          -4
+        ],
+        "size": [
+          8,
+          14,
+          8
+        ]
+      },
+      "minecraft:custom_components": [
+        "furnideco:emit_sound",
+        "furnideco:turn_on"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "rustic.ceiling_fan_on",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:tick": {
+            "looping": true,
+            "interval_range": [
+              10,
+              15
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "rustic.ceiling_fan_off",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:tick": {
+            "looping": false,
+            "interval_range": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

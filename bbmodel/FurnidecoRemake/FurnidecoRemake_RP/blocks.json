@@ -1,0 +1,304 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "furnideco:carpentry_table": {
+    "sound": "wood"
+  },
+  "furnideco:dummy_fire": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.oak.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.oak.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.stool": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.book": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.radio": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.lamp": {
+    "sound": "glass"
+  },
+  "furnideco:rustic.trash_can": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.clock": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bottle": {
+    "sound": "glass"
+  },
+  "furnideco:rustic.vase": {
+    "sound": "glass"
+  },
+  "furnideco:rustic.curtain": {
+    "sound": "cloth"
+  },
+  "furnideco:rustic.step_ladder": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.plant_pot": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.grandfather_clock": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.ceiling_fan": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mounted_goat_horn": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.chandelier": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.shelve": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.oak.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.rocking_chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.oak.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.chair": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.television": {
+    "sound": "stone"
+  },
+  "furnideco:rustic.oak.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.coffee_table": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.oak.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.cabinet": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.oak.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.spruce.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.birch.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.jungle.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.acacia.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.dark_oak.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.crimson.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.warped.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.cherry.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.mangrove.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.bamboo.sofa": {
+    "sound": "wood"
+  },
+  "furnideco:rustic.scroll": {
+    "sound": "cloth"
+  },
+  "furnideco:rustic.fire_pit": {
+    "sound": "metal"
+  },
+  "furnideco:rustic.globe": {
+    "sound": "metal"
+  },
+  "furnideco:rustic.mailbox": {
+    "sound": "metal"
+  }
+}

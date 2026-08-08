@@ -1,0 +1,152 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "identifier": "furnideco:rustic.radio",
+      "states": {
+        "furnideco:is_on": [
+          0,
+          1
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:radio": {},
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rustic.radio",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:map_color": "#665537",
+      "minecraft:loot": "loot_tables/block/rustic/radio.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 40,
+        "destroy_chance_modifier": 40
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -3
+        ],
+        "size": [
+          14,
+          9,
+          6
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -7,
+          0,
+          -3
+        ],
+        "size": [
+          14,
+          9,
+          6
+        ]
+      },
+      "minecraft:custom_components": [
+        "furnideco:turn_on",
+        "furnideco:emit_particles"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:tick": {
+            "looping": true,
+            "interval_range": [
+              10,
+              20
+            ]
+          },
+          "minecraft:geometry": "geometry.rustic.radio"
+        }
+      },
+      {
+        "condition": "query.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.radio_off",
+          "minecraft:tick": {
+            "looping": false,
+            "interval_range": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "authors": ["Kanadeyoru"]
+  },
+  "header": {
+    "name": "Furnideco Remake",
+    "description": "FurniDeco adds 27 pieces of functional, decorative and unique-looking furniture that fit with the vanilla style. With more than 80 variants in total, FurniDeco gives you endless options to furniture & decorate your builds! - Maintained by Kanadeyoru",
+    "min_engine_version": [1, 21, 0],
+    "uuid": "f72ebfb2-2b40-4dc2-8dc4-f752dc83a4b4",
+    "version": [2, 0, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "35d9398e-c935-434b-922a-79d7d3c7782b",
+      "version": [2, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "64af32d4-4334-4db2-900c-31b499b8a109",
+      "version": [2, 0, 0]
+    }
+  ]
+}

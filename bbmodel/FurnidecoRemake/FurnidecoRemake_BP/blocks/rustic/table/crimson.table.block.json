@@ -1,0 +1,161 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.crimson.table",
+      "states": {
+        "furnideco:north_picket": [
+          0,
+          1
+        ],
+        "furnideco:south_picket": [
+          0,
+          1
+        ],
+        "furnideco:east_picket": [
+          0,
+          1
+        ],
+        "furnideco:west_picket": [
+          0,
+          1
+        ]
+      },
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:table": {},
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rustic.crimson.table",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:map_color": "#ba6337",
+      "minecraft:loot": "loot_tables/block/rustic/table/crimson.table.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 30
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:tick": {
+        "interval_range": [
+          3,
+          3
+        ]
+      },
+      "minecraft:geometry": "geometry.rustic.table",
+      "minecraft:custom_components": [
+        "furnideco:table_connection"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "!q.block_state('furnideco:north_picket')&&!q.block_state('furnideco:east_picket')&&!q.block_state('furnideco:south_picket')&&!q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:north_picket')&&!q.block_state('furnideco:east_picket')&&!q.block_state('furnideco:south_picket')&&!q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.end1"
+        }
+      },
+      {
+        "condition": "!q.block_state('furnideco:north_picket')&&q.block_state('furnideco:east_picket')&&!q.block_state('furnideco:south_picket')&&!q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.end2"
+        }
+      },
+      {
+        "condition": "!q.block_state('furnideco:north_picket')&&!q.block_state('furnideco:east_picket')&&q.block_state('furnideco:south_picket')&&!q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.end3"
+        }
+      },
+      {
+        "condition": "!q.block_state('furnideco:north_picket')&&!q.block_state('furnideco:east_picket')&&!q.block_state('furnideco:south_picket')&&q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.end4"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:north_picket')&&!q.block_state('furnideco:east_picket')&&!q.block_state('furnideco:south_picket')&&q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.corner1"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:north_picket')&&q.block_state('furnideco:east_picket')&&!q.block_state('furnideco:south_picket')&&!q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.corner2"
+        }
+      },
+      {
+        "condition": "!q.block_state('furnideco:north_picket')&&q.block_state('furnideco:east_picket')&&q.block_state('furnideco:south_picket')&&!q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.corner3"
+        }
+      },
+      {
+        "condition": "!q.block_state('furnideco:north_picket')&&!q.block_state('furnideco:east_picket')&&q.block_state('furnideco:south_picket')&&q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.corner4"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:north_picket')&&q.block_state('furnideco:south_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.center"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:east_picket')&&q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.center"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:north_picket')&&q.block_state('furnideco:south_picket')&&q.block_state('furnideco:east_picket')&&q.block_state('furnideco:west_picket')",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.table.center"
+        }
+      }
+    ]
+  }
+}

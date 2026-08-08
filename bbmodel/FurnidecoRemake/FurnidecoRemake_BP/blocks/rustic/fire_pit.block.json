@@ -1,0 +1,86 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.fire_pit",
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "states": {
+        "furnideco:is_on": [
+          0,
+          1
+        ]
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:fire_pit": {},
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rustic.fire_pit",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:map_color": "#2e2e58",
+      "minecraft:loot": "loot_tables/block/rustic/fire_pit.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:geometry": "geometry.rustic.fire_pit",
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          11,
+          12
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          4,
+          12
+        ]
+      },
+      "minecraft:custom_components": [
+        "furnideco:turn_on"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:light_emission": 0
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:light_emission": 15,
+          "minecraft:tick": {
+            "looping": true,
+            "interval_range": [
+              30,
+              90
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnideco:nametag_entity",
+      "is_summonable": true,
+      "is_spawnable": false
+    },
+    "component_groups": {
+      "furnideco:despawn": {
+        "minecraft:instant_despawn": {
+          "remove_child_entities": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:nameable": {
+        "always_show": true,
+        "allow_name_tag_renaming": true
+      },
+      "minecraft:custom_hit_test": {
+        "hitboxes": [
+          {
+            "width": 0.2,
+            "height": 0.25,
+            "pivot": [
+              0,
+              0.4,
+              0
+            ]
+          }
+        ]
+      },
+      "minecraft:type_family": {
+        "family": [
+          "furnideco",
+          "mailbox"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:environment_sensor": {
+        "triggers": [
+          {
+            "filters": {
+              "test": "is_riding",
+              "subject": "self",
+              "operator": "==",
+              "value": false
+            },
+            "event": "furnideco:despawn"
+          }
+        ]
+      }
+    },
+    "events": {
+      "furnideco:despawn": {
+        "add": {
+          "component_groups": [
+            "furnideco:despawn"
+          ]
+        }
+      }
+    }
+  }
+}

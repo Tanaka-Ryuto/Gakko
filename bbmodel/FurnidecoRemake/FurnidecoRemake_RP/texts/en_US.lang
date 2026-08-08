@@ -1,0 +1,126 @@
+pack.name=§6FurniDeco Refurbish RP§r
+pack.description=Adds 26 pieces of functional, decorative and unique furniture that fit with the Minecraft Vanilla style.
+
+
+## Items
+item.furnideco:paint_brush=Paint Brush
+
+
+## Blocks
+tile.furnideco:carpentry_table.name=Carpentry Table
+
+tile.furnideco:rustic.oak.table.name=Oak Table
+tile.furnideco:rustic.spruce.table.name=Spruce Table
+tile.furnideco:rustic.birch.table.name=Birch Table
+tile.furnideco:rustic.jungle.table.name=Jungle Table
+tile.furnideco:rustic.acacia.table.name=Acacia Table
+tile.furnideco:rustic.dark_oak.table.name=Dark Oak Table
+tile.furnideco:rustic.crimson.table.name=Crimson Table
+tile.furnideco:rustic.warped.table.name=Warped Table
+tile.furnideco:rustic.cherry.table.name=Cherry Table
+tile.furnideco:rustic.bamboo.table.name=Bamboo Table
+tile.furnideco:rustic.mangrove.table.name=Mangrove Table
+tile.furnideco:rustic.oak.stool.name=Oak Stool
+tile.furnideco:rustic.spruce.stool.name=Spruce Stool
+tile.furnideco:rustic.birch.stool.name=Birch Stool
+tile.furnideco:rustic.jungle.stool.name=Jungle Stool
+tile.furnideco:rustic.acacia.stool.name=Acacia Stool
+tile.furnideco:rustic.dark_oak.stool.name=Dark Oak Stool
+tile.furnideco:rustic.crimson.stool.name=Crimson Stool
+tile.furnideco:rustic.warped.stool.name=Warped Stool
+tile.furnideco:rustic.cherry.stool.name=Cherry Stool
+tile.furnideco:rustic.bamboo.stool.name=Bamboo Stool
+tile.furnideco:rustic.mangrove.stool.name=Mangrove Stool
+tile.furnideco:rustic.book.name=Book
+tile.furnideco:rustic.radio.name=Radio
+tile.furnideco:rustic.lamp.name=Lamp
+tile.furnideco:rustic.trash_can.name=Trash Can
+tile.furnideco:rustic.clock.name=Clock
+tile.furnideco:rustic.bottle.name=Bottle
+tile.furnideco:rustic.vase.name=Vase
+tile.furnideco:rustic.curtain.name=Curtain
+tile.furnideco:rustic.step_ladder.name=Step Ladder
+tile.furnideco:rustic.plant_pot.name=Plant Pot
+tile.furnideco:rustic.grandfather_clock.name=Grandfather Clock
+tile.furnideco:rustic.ceiling_fan.name=Ceiling Fan
+tile.furnideco:rustic.mounted_goat_horn.name=Mounted Goat Horn
+tile.furnideco:rustic.chandelier.name=Chandelier
+tile.furnideco:rustic.shelve.name=Shelve
+tile.furnideco:rustic.oak.rocking_chair.name=Oak Rocking Chair
+tile.furnideco:rustic.spruce.rocking_chair.name=Spruce Rocking Chair
+tile.furnideco:rustic.birch.rocking_chair.name=Birch Rocking Chair
+tile.furnideco:rustic.jungle.rocking_chair.name=Jungle Rocking Chair
+tile.furnideco:rustic.acacia.rocking_chair.name=Acacia Rocking Chair
+tile.furnideco:rustic.dark_oak.rocking_chair.name=Dark Oak Rocking Chair
+tile.furnideco:rustic.crimson.rocking_chair.name=Crimson Rocking Chair
+tile.furnideco:rustic.warped.rocking_chair.name=Warped Rocking Chair
+tile.furnideco:rustic.cherry.rocking_chair.name=Cherry Rocking Chair
+tile.furnideco:rustic.bamboo.rocking_chair.name=Bamboo Rocking Chair
+tile.furnideco:rustic.mangrove.rocking_chair.name=Mangrove Rocking Chair
+tile.furnideco:rustic.oak.chair.name=Oak Chair
+tile.furnideco:rustic.spruce.chair.name=Spruce Chair
+tile.furnideco:rustic.birch.chair.name=Birch Chair
+tile.furnideco:rustic.jungle.chair.name=Jungle Chair
+tile.furnideco:rustic.acacia.chair.name=Acacia Chair
+tile.furnideco:rustic.dark_oak.chair.name=Dark Oak Chair
+tile.furnideco:rustic.crimson.chair.name=Crimson Chair
+tile.furnideco:rustic.warped.chair.name=Warped Chair
+tile.furnideco:rustic.cherry.chair.name=Cherry Chair
+tile.furnideco:rustic.bamboo.chair.name=Bamboo Chair
+tile.furnideco:rustic.mangrove.chair.name=Mangrove Chair
+tile.furnideco:rustic.television.name=Television
+tile.furnideco:rustic.oak.coffee_table.name=Oak Coffee Table
+tile.furnideco:rustic.spruce.coffee_table.name=Spruce Coffee Table
+tile.furnideco:rustic.birch.coffee_table.name=Birch Coffee Table
+tile.furnideco:rustic.jungle.coffee_table.name=Jungle Coffee Table
+tile.furnideco:rustic.acacia.coffee_table.name=Acacia Coffee Table
+tile.furnideco:rustic.dark_oak.coffee_table.name=Dark Oak Coffee Table
+tile.furnideco:rustic.crimson.coffee_table.name=Crimson Coffee Table
+tile.furnideco:rustic.warped.coffee_table.name=Warped Coffee Table
+tile.furnideco:rustic.cherry.coffee_table.name=Cherry Coffee Table
+tile.furnideco:rustic.bamboo.coffee_table.name=Bamboo Coffee Table
+tile.furnideco:rustic.mangrove.coffee_table.name=Mangrove Coffee Table
+tile.furnideco:rustic.oak.cabinet.name=Oak Cabinet
+tile.furnideco:rustic.spruce.cabinet.name=Spruce Cabinet
+tile.furnideco:rustic.birch.cabinet.name=Birch Cabinet
+tile.furnideco:rustic.jungle.cabinet.name=Jungle Cabinet
+tile.furnideco:rustic.acacia.cabinet.name=Acacia Cabinet
+tile.furnideco:rustic.dark_oak.cabinet.name=Dark Oak Cabinet
+tile.furnideco:rustic.crimson.cabinet.name=Crimson Cabinet
+tile.furnideco:rustic.warped.cabinet.name=Warped Cabinet
+tile.furnideco:rustic.cherry.cabinet.name=Cherry Cabinet
+tile.furnideco:rustic.bamboo.cabinet.name=Bamboo Cabinet
+tile.furnideco:rustic.mangrove.cabinet.name=Mangrove Cabinet
+tile.furnideco:rustic.oak.sofa.name=Oak Sofa
+tile.furnideco:rustic.spruce.sofa.name=Spruce Sofa
+tile.furnideco:rustic.birch.sofa.name=Birch Sofa
+tile.furnideco:rustic.jungle.sofa.name=Jungle Sofa
+tile.furnideco:rustic.acacia.sofa.name=Acacia Sofa
+tile.furnideco:rustic.dark_oak.sofa.name=Dark Oak Sofa
+tile.furnideco:rustic.crimson.sofa.name=Crimson Sofa
+tile.furnideco:rustic.warped.sofa.name=Warped Sofa
+tile.furnideco:rustic.cherry.sofa.name=Cherry Sofa
+tile.furnideco:rustic.bamboo.sofa.name=Bamboo Sofa
+tile.furnideco:rustic.mangrove.sofa.name=Mangrove Sofa
+tile.furnideco:rustic.scroll.name=Scroll
+tile.furnideco:rustic.fire_pit.name=Fire Pit
+tile.furnideco:rustic.globe.name=Globe
+tile.furnideco:rustic.mailbox.name=Mailbox
+
+## Entities
+entity.furnideco:seat.rocking_chair.name=Seat Rocking Chair
+entity.furnideco:seat.rustic_chair.name=Seat Chair
+entity.furnideco:seat.sofa.name=Seat Sofa
+entity.furnideco:seat.stool.name=Seat Stool
+entity.furnideco:storage.name=Storage
+entity.furnideco:spawn_item.name=Spawn Item
+
+
+## Interactions
+action.hint.exit.furnideco:seat.sofa=Jump to stand up.
+action.hint.exit.furnideco:seat.stool=Jump to stand up.
+action.hint.exit.furnideco:seat.rustic_chair=Jump to stand up.
+action.hint.exit.furnideco:seat.rocking_chair=Jump to stand up.
+
+## UI
+ui.cabinet.name=Cabinet

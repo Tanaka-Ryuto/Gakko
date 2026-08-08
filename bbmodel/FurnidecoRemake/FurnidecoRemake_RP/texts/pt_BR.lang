@@ -1,0 +1,126 @@
+pack.name=§6FurniDeco Refurbish RP§r
+pack.description=Adicione 26 peças de móveis funcionais, decorativos e que seguem o estilo Vanilla do Minecraft.
+
+
+## Items
+item.furnideco:paint_brush.name=Pincel de Tinta
+
+
+## Blocks
+tile.furnideco:carpentry_table.name=Mesa de Carpintaria
+
+tile.furnideco:rustic.oak.table.name=Mesa de Carvalho
+tile.furnideco:rustic.spruce.table.name=Mesa de Pinheiro
+tile.furnideco:rustic.birch.table.name=Mesa de Bétula
+tile.furnideco:rustic.jungle.table.name=Mesa de Madeira da Selva
+tile.furnideco:rustic.acacia.table.name=Mesa de Acácia
+tile.furnideco:rustic.dark_oak.table.name=Mesa de Carvalho Escuro
+tile.furnideco:rustic.crimson.table.name=Mesa Carmesim
+tile.furnideco:rustic.warped.table.name=Mesa Distorcida
+tile.furnideco:rustic.cherry.table.name=Mesa de Cerejeira
+tile.furnideco:rustic.bamboo.table.name=Mesa de Bambu
+tile.furnideco:rustic.mangrove.table.name=Mesa de Mangue
+tile.furnideco:rustic.oak.stool.name=Banco de Carvalho
+tile.furnideco:rustic.spruce.stool.name=Banco de Pinheiro
+tile.furnideco:rustic.birch.stool.name=Banco de Bétula
+tile.furnideco:rustic.jungle.stool.name=Banco de Madeira da Selva
+tile.furnideco:rustic.acacia.stool.name=Banco de Acácia
+tile.furnideco:rustic.dark_oak.stool.name=Banco de Carvalho Escuro
+tile.furnideco:rustic.crimson.stool.name=Banco Carmesim
+tile.furnideco:rustic.warped.stool.name=Banco Distorcido
+tile.furnideco:rustic.cherry.stool.name=Banco de Cerejeira
+tile.furnideco:rustic.bamboo.stool.name=Banco de Bambu
+tile.furnideco:rustic.mangrove.stool.name=Banco de Mangue
+tile.furnideco:rustic.book.name=Livro
+tile.furnideco:rustic.radio.name=Rádio
+tile.furnideco:rustic.lamp.name=Luminária
+tile.furnideco:rustic.trash_can.name=Lixeira
+tile.furnideco:rustic.clock.name=Relógio
+tile.furnideco:rustic.bottle.name=Garrafa
+tile.furnideco:rustic.vase.name=Vaso
+tile.furnideco:rustic.curtain.name=Cortina
+tile.furnideco:rustic.step_ladder.name=Escada Portátil
+tile.furnideco:rustic.plant_pot.name=Vaso de Planta
+tile.furnideco:rustic.grandfather_clock.name=Relógio do Vovô
+tile.furnideco:rustic.ceiling_fan.name=Ventilador de Teto
+tile.furnideco:rustic.mounted_goat_horn.name=Trófeu de Chifre de Cabra
+tile.furnideco:rustic.chandelier.name=Lustre
+tile.furnideco:rustic.shelve.name=Prateleira
+tile.furnideco:rustic.oak.rocking_chair.name=Cadeira de Balanço de Carvalho
+tile.furnideco:rustic.spruce.rocking_chair.name=Cadeira de Balanço de Pinheiro
+tile.furnideco:rustic.birch.rocking_chair.name=Cadeira de Balanço de Bétula
+tile.furnideco:rustic.jungle.rocking_chair.name=Cadeira de Balanço de Madeira da Selva
+tile.furnideco:rustic.acacia.rocking_chair.name=Cadeira de Balanço de Acácia
+tile.furnideco:rustic.dark_oak.rocking_chair.name=Cadeira de Balanço de Carvalho Escuro
+tile.furnideco:rustic.crimson.rocking_chair.name=Cadeira de Balanço Carmesim
+tile.furnideco:rustic.warped.rocking_chair.name=Cadeira de Balanço Distorcida
+tile.furnideco:rustic.cherry.rocking_chair.name=Cadeira de Balanço de Cerejeira
+tile.furnideco:rustic.bamboo.rocking_chair.name=Cadeira de Balanço de Bambu
+tile.furnideco:rustic.mangrove.rocking_chair.name=Cadeira de Balanço de Mangue
+tile.furnideco:rustic.oak.chair.name=Cadeira de Carvalho
+tile.furnideco:rustic.spruce.chair.name=Cadeira de Pinheiro
+tile.furnideco:rustic.birch.chair.name=Cadeira de Bétula
+tile.furnideco:rustic.jungle.chair.name=Cadeira de Madeira da Selva
+tile.furnideco:rustic.acacia.chair.name=Cadeira de Acácia
+tile.furnideco:rustic.dark_oak.chair.name=Cadeira de Carvalho Escuro
+tile.furnideco:rustic.crimson.chair.name=Cadeira Carmesim
+tile.furnideco:rustic.warped.chair.name=Cadeira Distorcida
+tile.furnideco:rustic.cherry.chair.name=Cadeira de Cerejeira
+tile.furnideco:rustic.bamboo.chair.name=Cadeira de Bambu
+tile.furnideco:rustic.mangrove.chair.name=Cadeira de Mangue
+tile.furnideco:rustic.television.name=Televisão
+tile.furnideco:rustic.oak.coffee_table.name=Mesa de Café de Carvalho
+tile.furnideco:rustic.spruce.coffee_table.name=Mesa de Café de Pinheiro
+tile.furnideco:rustic.birch.coffee_table.name=Mesa de Café de Bétula
+tile.furnideco:rustic.jungle.coffee_table.name=Mesa de Café de Madeira da Selva
+tile.furnideco:rustic.acacia.coffee_table.name=Mesa de Café de Acácia
+tile.furnideco:rustic.dark_oak.coffee_table.name=Mesa de Café de Carvalho Escuro
+tile.furnideco:rustic.crimson.coffee_table.name=Mesa de Café Carmesim
+tile.furnideco:rustic.warped.coffee_table.name=Mesa de Café Distorcida
+tile.furnideco:rustic.cherry.coffee_table.name=Mesa de Café de Cerejeira
+tile.furnideco:rustic.bamboo.coffee_table.name=Mesa de Café de Bambu
+tile.furnideco:rustic.mangrove.coffee_table.name=Mesa de Café de Mangue
+tile.furnideco:rustic.oak.cabinet.name=Gabinete de Carvalho
+tile.furnideco:rustic.spruce.cabinet.name=Gabinete de Pinheiro
+tile.furnideco:rustic.birch.cabinet.name=Gabinete de Bétula
+tile.furnideco:rustic.jungle.cabinet.name=Gabinete de Madeira da Selva
+tile.furnideco:rustic.acacia.cabinet.name=Gabinete de Acácia
+tile.furnideco:rustic.dark_oak.cabinet.name=Gabinete de Carvalho Escuro
+tile.furnideco:rustic.crimson.cabinet.name=Gabinete de Carmesim
+tile.furnideco:rustic.warped.cabinet.name=Gabinete Distorcido
+tile.furnideco:rustic.cherry.cabinet.name=Gabinete de Cerejeira
+tile.furnideco:rustic.bamboo.cabinet.name=Gabinete de Bambu
+tile.furnideco:rustic.mangrove.cabinet.name=Gabinete de Mangue
+tile.furnideco:rustic.oak.sofa.name=Sofá de Carvalho
+tile.furnideco:rustic.spruce.sofa.name=Sofá de Pinheiro
+tile.furnideco:rustic.birch.sofa.name=Sofá de Bétula
+tile.furnideco:rustic.jungle.sofa.name=Sofá de Madeira da Selva
+tile.furnideco:rustic.acacia.sofa.name=Sofá de Acácia
+tile.furnideco:rustic.dark_oak.sofa.name=Sofá de Carvalho Escuro
+tile.furnideco:rustic.crimson.sofa.name=Sofá Carmesim
+tile.furnideco:rustic.warped.sofa.name=Sofá Distorcido
+tile.furnideco:rustic.cherry.sofa.name=Sofá de Cerejeira
+tile.furnideco:rustic.bamboo.sofa.name=Sofá de Bambu
+tile.furnideco:rustic.mangrove.sofa.name=Sofá de Mangue
+tile.furnideco:rustic.scroll.name=Pergaminho
+tile.furnideco:rustic.fire_pit.name=Fogueira de Metal
+tile.furnideco:rustic.globe.name=Globo
+tile.furnideco:rustic.mailbox.name=Caixa de Correio
+
+## Entities
+entity.furnideco:seat.rocking_chair.name=Assento de Cadeira de Balanço
+entity.furnideco:seat.rustic_chair.name=Assento de Cadeira
+entity.furnideco:seat.sofa.name=Assento de Sofá
+entity.furnideco:seat.stool.name=Assento de Banco
+entity.furnideco:storage.name=Despensa
+entity.furnideco:spawn_item.name=Invocar Item
+
+
+## Interactions
+action.hint.exit.furnideco:seat.sofa=Pule para se levantar.
+action.hint.exit.furnideco:seat.stool=Pule para se levantar.
+action.hint.exit.furnideco:seat.rustic_chair=Pule para se levantar.
+action.hint.exit.furnideco:seat.rocking_chair=Pule para se levantar.
+
+## UI
+ui.cabinet.name=Gabinete

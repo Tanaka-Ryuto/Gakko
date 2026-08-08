@@ -1,0 +1,258 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.oak.rocking_chair",
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "states": {
+        "furnideco:color": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:rocking_chair": {},
+      "minecraft:map_color": "#ba6337",
+      "minecraft:loot": "loot_tables/block/rustic/rocking_chair/oak.rocking_chair.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 30
+      },
+      "minecraft:geometry": "geometry.rustic.rocking_chair",
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          15,
+          14
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          7,
+          12
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_0",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_1",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_2",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_3",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_4",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 5",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_5",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 6",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_6",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 7",
+        "components": {
+          "minecraft:material_instances": {
+            "cloth": {
+              "texture": "rustic.rocking_chair.color_7",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.oak.rocking_chair",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

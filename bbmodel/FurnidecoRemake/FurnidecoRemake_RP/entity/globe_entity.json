@@ -1,0 +1,27 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnideco:globe_entity",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/globe_entity"
+      },
+      "geometry": {
+        "default": "geometry.globe_entity"
+      },
+      "animations": {
+        "idle": "animation.globe_entity.idle"
+      },
+      "sound_effects": {
+        "globe_still": "furnideco:furnideco.globe_still"
+      },
+      "scripts": {},
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.curtain",
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "states": {
+        "furnideco:is_on": [
+          0,
+          1
+        ],
+        "furnideco:color": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "furnideco:default": [
+          0,
+          1
+        ],
+        "furnideco:connected_right": [
+          0,
+          1
+        ],
+        "furnideco:connected_middle": [
+          0,
+          1
+        ],
+        "furnideco:connected_left": [
+          0,
+          1
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "side"
+            ]
+          }
+        ]
+      },
+      "minecraft:map_color": "#5c3e33",
+      "minecraft:loot": "loot_tables/block/rustic/curtain.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.8
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 50,
+        "destroy_chance_modifier": 40
+      },
+      "minecraft:custom_components": [
+        "furnideco:emit_sound",
+        "furnideco:turn_on",
+        "furnideco:connected_place"
+      ],
+      "minecraft:tick": {
+        "looping": true,
+        "interval_range": [
+          20,
+          20
+        ]
+      },
+      "minecraft:geometry": "geometry.rustic.curtain.untied"
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:is_on') == 0",
+        "components": {
+          "tag:furnideco:curtain_tied": {},
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              6
+            ],
+            "size": [
+              16,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:is_on') == 1",
+        "components": {
+          "tag:furnideco:curtain_untied": {},
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              6
+            ],
+            "size": [
+              16,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_0",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_1",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_2",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_3",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_4",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 5",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_5",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 6",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_6",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 7",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_7",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 8",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_8",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 9",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_9",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 10",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_10",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 11",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_11",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 12",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_12",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 13",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_13",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 14",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_14",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 15",
+        "components": {
+          "minecraft:material_instances": {
+            "curtain": {
+              "texture": "rustic.curtain.color_15",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.curtain",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_left') == 1 && q.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.curtain.tied.left"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_right') == 1 && q.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.curtain.tied.right"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_middle') == 1 && q.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.curtain.tied.middle"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_left') == 1 && q.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.curtain.untied"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_right') == 1 && q.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.curtain.untied"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_middle') == 1 && q.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.curtain.untied"
+        }
+      }
+    ]
+  }
+}

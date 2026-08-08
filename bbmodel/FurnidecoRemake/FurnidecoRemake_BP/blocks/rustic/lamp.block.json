@@ -1,0 +1,300 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "identifier": "furnideco:rustic.lamp",
+      "states": {
+        "furnideco:is_on": [
+          0,
+          1
+        ]
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:block_face"
+          ]
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'down'",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.lamp.hung",
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              16,
+              8
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              8,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'up'",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.lamp",
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              12,
+              8
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              12,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'north'",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.lamp.mounted",
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              16,
+              12
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              8,
+              8
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'south'",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.lamp.mounted",
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              16,
+              12
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              8,
+              8
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'west'",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.lamp.mounted",
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              16,
+              12
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              8,
+              8
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'east'",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.lamp.mounted",
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              16,
+              12
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0,
+              -4
+            ],
+            "size": [
+              8,
+              8,
+              8
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:is_on') == 0",
+        "components": {
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "rustic.lamp",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:tick": {
+            "looping": false,
+            "interval_range": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:is_on') == 1",
+        "components": {
+          "minecraft:light_emission": 7,
+          "minecraft:material_instances": {
+            "lamp": {
+              "texture": "rustic.lamp",
+              "render_method": "alpha_test",
+              "face_dimming": false
+            },
+            "*": {
+              "texture": "rustic.lamp",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:tick": {
+            "looping": true,
+            "interval_range": [
+              30,
+              120
+            ]
+          }
+        }
+      }
+    ],
+    "components": {
+      "tag:rustic": {},
+      "tag:lamp": {},
+      "minecraft:map_color": "#feffdc",
+      "minecraft:loot": "loot_tables/block/rustic/lamp.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 20,
+        "destroy_chance_modifier": 20
+      },
+      "minecraft:custom_components": [
+        "furnideco:emit_particles",
+        "furnideco:turn_on"
+      ]
+    }
+  }
+}

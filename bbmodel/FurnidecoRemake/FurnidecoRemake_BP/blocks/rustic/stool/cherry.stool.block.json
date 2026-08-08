@@ -1,0 +1,347 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.cherry.stool",
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "states": {
+        "furnideco:color": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:stool": {},
+      "minecraft:map_color": "#ba6337",
+      "minecraft:loot": "loot_tables/block/rustic/stool/cherry.stool.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 30
+      },
+      "minecraft:geometry": "geometry.rustic.stool",
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          11,
+          14
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          11,
+          14
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('furnideco:color') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_0",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_1",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_2",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_3",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_4",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 5",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_5",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 6",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_6",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 7",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_7",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 8",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_8",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 9",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_9",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 10",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_10",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 11",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_11",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 12",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_12",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 13",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_13",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 14",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_14",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:color') == 15",
+        "components": {
+          "minecraft:material_instances": {
+            "cushion": {
+              "texture": "rustic.stool.color_15",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            },
+            "*": {
+              "texture": "rustic.cherry.stool",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

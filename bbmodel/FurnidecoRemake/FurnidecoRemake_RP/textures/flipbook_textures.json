@@ -1,0 +1,20 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/dummy_fire",
+    "atlas_tile": "dummy_fire",
+    "ticks_per_frame": 2,
+    "blend_frames": false
+  },
+  {
+    "flipbook_texture": "textures/blocks/rustic/television/television_on",
+    "atlas_tile": "rustic.television_on",
+    "ticks_per_frame": 5,
+    "blend_frames": false
+  },
+  {
+    "flipbook_texture": "textures/blocks/rustic/ceiling_fan/ceiling_fan_on",
+    "atlas_tile": "rustic.ceiling_fan_on",
+    "ticks_per_frame": 1,
+    "blend_frames": false
+  }
+]

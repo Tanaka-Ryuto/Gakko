@@ -1,0 +1,207 @@
+{
+  "furnideco.paint": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "sounds/customization/paint",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.mailbox_close": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/mailbox_close",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.mailbox_open": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/mailbox_open",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.television_off": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/television_off",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.globe_spin": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/globe_spin",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.globe_still": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/globe_still",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.television_on": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/television_on",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.switch": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/switch",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.switch2": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/switch2",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.aerial": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/aerial",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.tick": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/ambient/tick",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.tick2": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/ambient/tick2",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.tick3": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/ambient/tick3",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.fan": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/ambient/fan",
+        "volume": 1.4,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.book.stack": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/book/stack1",
+        "volume": 5,
+        "load_on_low_memory": true
+      },
+      {
+        "name": "sounds/interactivity/book/stack2",
+        "volume": 5,
+        "load_on_low_memory": true
+      },
+      {
+        "name": "sounds/interactivity/book/stack3",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.bottle.stack": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/bottle/stack1",
+        "volume": 5,
+        "load_on_low_memory": true
+      },
+      {
+        "name": "sounds/interactivity/bottle/stack2",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.tie": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/curtain/tie",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.untie": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/curtain/untie",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  },
+  "furnideco.goat_horn": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/interactivity/goat_horn",
+        "volume": 5,
+        "load_on_low_memory": true
+      }
+    ]
+  }
+}

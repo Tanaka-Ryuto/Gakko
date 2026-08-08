@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "furnideco:rustic.mangrove.chair",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

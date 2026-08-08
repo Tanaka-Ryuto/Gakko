@@ -1,0 +1,31 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnideco:paint_brush"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "#",
+      "A",
+      "B"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:feather"
+      },
+      "A": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "B": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "furnideco:paint_brush",
+      "count": 1
+    }
+  }
+}

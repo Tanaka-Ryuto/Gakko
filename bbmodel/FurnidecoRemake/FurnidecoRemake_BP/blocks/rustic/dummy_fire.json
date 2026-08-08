@@ -1,0 +1,48 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:dummy_fire",
+      "menu_category": {
+        "is_hidden_in_commands": false,
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "dummy_fire",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 0,
+        "destroy_chance_modifier": 0
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.dummy_fire"
+      },
+      "minecraft:selection_box": false,
+      "minecraft:collision_box": false,
+      "minecraft:tick": {
+        "looping": true,
+        "interval_range": [
+          5,
+          5
+        ]
+      },
+      "minecraft:custom_components": [
+        "furnideco:check_block"
+      ]
+    }
+  }
+}

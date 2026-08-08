@@ -1,0 +1,212 @@
+ {
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.acacia.cabinet",
+      "states": {
+        "furnideco:default": [
+          0,
+          1
+        ],
+        "furnideco:connected_right": [
+          0,
+          1
+        ],
+        "furnideco:connected_middle": [
+          0,
+          1
+        ],
+        "furnideco:connected_left": [
+          0,
+          1
+        ],
+        "furnideco:color": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      },
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:cabinet": {},
+      "minecraft:map_color": "#d7c185",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 30
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          2,
+          -4
+        ],
+        "size": [
+          16,
+          14,
+          12
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          2,
+          -4
+        ],
+        "size": [
+          16,
+          14,
+          12
+        ]
+      },
+      "minecraft:custom_components": [
+        "furnideco:summon_entity",
+        "furnideco:connected_place"
+      ],
+      "minecraft:geometry": "geometry.rustic.cabinet",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rustic.acacia.cabinet",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_left') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "rustic.acacia.cabinet.left",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:geometry": {
+            "identifier": "geometry.rustic.cabinet",
+            "bone_visibility": {
+              "legs1": true,
+              "legs2": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_right') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "rustic.acacia.cabinet.right",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:geometry": {
+            "identifier": "geometry.rustic.cabinet",
+            "bone_visibility": {
+              "legs1": false,
+              "legs2": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:connected_middle') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "rustic.acacia.cabinet.middle",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false
+            }
+          },
+          "minecraft:geometry": {
+            "identifier": "geometry.rustic.cabinet",
+            "bone_visibility": {
+              "legs1": false,
+              "legs2": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

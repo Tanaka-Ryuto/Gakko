@@ -1,0 +1,27 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnideco:rustic.globe"
+    },
+    "tags": [
+      "carpentry_table"
+    ],
+    "pattern": [
+      "A# ",
+      "AAA"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:empty_map"
+      },
+      "A": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "result": {
+      "item": "furnideco:rustic.globe",
+      "count": 1
+    }
+  }
+}

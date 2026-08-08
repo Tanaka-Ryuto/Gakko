@@ -1,0 +1,115 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnideco:rustic.plant_pot",
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "states": {
+        "furnideco:plant": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:plant_pot": {},
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rustic.plant_pot",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:map_color": "#937131",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 40,
+        "destroy_chance_modifier": 50
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -5,
+          0,
+          -5
+        ],
+        "size": [
+          10,
+          11,
+          10
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -5,
+          0,
+          -5
+        ],
+        "size": [
+          10,
+          11,
+          10
+        ]
+      },
+      "minecraft:custom_components": [
+        "furnideco:plant_pot"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('furnideco:plant') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.plant_pot.empty",
+          "minecraft:loot": "loot_tables/block/rustic/plant_pot/empty.loot.json"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:plant') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.plant_pot.cactus",
+          "minecraft:loot": "loot_tables/block/rustic/plant_pot/cactus.loot.json"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:plant') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.plant_pot.sweet_berries",
+          "minecraft:loot": "loot_tables/block/rustic/plant_pot/sweet_berries.loot.json"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:plant') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.plant_pot.bamboo",
+          "minecraft:loot": "loot_tables/block/rustic/plant_pot/bamboo.loot.json"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:plant') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.plant_pot.deadbush",
+          "minecraft:loot": "loot_tables/block/rustic/plant_pot/deadbush.loot.json"
+        }
+      },
+      {
+        "condition": "q.block_state('furnideco:plant') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.rustic.plant_pot.torchflower",
+          "minecraft:loot": "loot_tables/block/rustic/plant_pot/torchflower.loot.json"
+        }
+      }
+    ]
+  }
+}

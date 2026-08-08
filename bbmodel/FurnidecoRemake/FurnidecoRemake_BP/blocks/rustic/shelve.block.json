@@ -1,0 +1,126 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "menu_category": {
+        "group": "construction",
+        "category": "construction"
+      },
+      "identifier": "furnideco:rustic.shelve",
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "tag:rustic": {},
+      "tag:shelve": {},
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rustic.shelve",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "side"
+            ]
+          }
+        ]
+      },
+      "minecraft:map_color": "#937131",
+      "minecraft:loot": "loot_tables/block/rustic/shelve.loot.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.0
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 30
+      },
+      "minecraft:geometry": "geometry.rustic.shelve",
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          11,
+          -4
+        ],
+        "size": [
+          16,
+          5,
+          12
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          11,
+          -4
+        ],
+        "size": [
+          16,
+          5,
+          12
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

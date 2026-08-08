@@ -1,0 +1,39 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.globe_entity.idle": {
+      "animation_length": 2.25,
+      "bones": {
+        "bone": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.5": [
+              0,
+              -270,
+              0
+            ],
+            "1.25": [
+              0,
+              -720,
+              0
+            ],
+            "2.25": [
+              0,
+              -1080,
+              0
+            ]
+          }
+        }
+      },
+      "sound_effects": {
+        "1.7083": {
+          "effect": "furnideco.globe_still"
+        }
+      }
+    }
+  }
+}

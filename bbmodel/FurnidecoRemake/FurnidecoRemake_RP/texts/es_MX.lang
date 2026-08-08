@@ -1,0 +1,125 @@
+pack.name=§6FurniDeco Refurbish RP§r
+pack.description=Agrega 26 piezas de muebles funcionales, decorativos y únicos que encajan con el estilo Vanilla de Minecraft.
+
+
+## Ítems
+item.furnideco:paint_brush.name=Pincel de pintura
+
+
+## Bloques
+tile.furnideco:carpentry_table.name=Mesa de carpintería
+
+tile.furnideco:rustic.oak.table.name=Mesa de roble
+tile.furnideco:rustic.spruce.table.name=Mesa de abeto
+tile.furnideco:rustic.birch.table.name=Mesa de abedul
+tile.furnideco:rustic.jungle.table.name=Mesa de jungla
+tile.furnideco:rustic.acacia.table.name=Mesa de acacia
+tile.furnideco:rustic.dark_oak.table.name=Mesa de roble oscuro
+tile.furnideco:rustic.crimson.table.name=Mesa carmesí
+tile.furnideco:rustic.warped.table.name=Mesa deformada
+tile.furnideco:rustic.cherry.table.name=Mesa de cerezo
+tile.furnideco:rustic.bamboo.table.name=Mesa de bambú
+tile.furnideco:rustic.mangrove.table.name=Mesa de manglar
+tile.furnideco:rustic.oak.stool.name=Taburete de roble
+tile.furnideco:rustic.spruce.stool.name=Taburete de abeto
+tile.furnideco:rustic.birch.stool.name=Taburete de abedul
+tile.furnideco:rustic.jungle.stool.name=Taburete de jungla
+tile.furnideco:rustic.acacia.stool.name=Taburete de acacia
+tile.furnideco:rustic.dark_oak.stool.name=Taburete de roble oscuro
+tile.furnideco:rustic.crimson.stool.name=Taburete carmesí
+tile.furnideco:rustic.warped.stool.name=Taburete deformado
+tile.furnideco:rustic.cherry.stool.name=Taburete de cerezo
+tile.furnideco:rustic.bamboo.stool.name=Taburete de bambú
+tile.furnideco:rustic.mangrove.stool.name=Taburete de manglar
+tile.furnideco:rustic.book.name=Libro
+tile.furnideco:rustic.radio.name=Radio
+tile.furnideco:rustic.lamp.name=Lámpara
+tile.furnideco:rustic.trash_can.name=Papelera
+tile.furnideco:rustic.clock.name=Reloj
+tile.furnideco:rustic.bottle.name=Botella
+tile.furnideco:rustic.vase.name=Jarrón
+tile.furnideco:rustic.curtain.name=Cortina
+tile.furnideco:rustic.step_ladder.name=Escalera de mano
+tile.furnideco:rustic.plant_pot.name=Maceta
+tile.furnideco:rustic.grandfather_clock.name=Reloj de pie
+tile.furnideco:rustic.ceiling_fan.name=Ventilador de techo
+tile.furnideco:rustic.mounted_goat_horn.name=Cuerno de cabra montado
+tile.furnideco:rustic.chandelier.name=Lámpara araña
+tile.furnideco:rustic.shelve.name=Estante
+tile.furnideco:rustic.oak.rocking_chair.name=Sillón mecedora de roble
+tile.furnideco:rustic.spruce.rocking_chair.name=Sillón mecedora de abeto
+tile.furnideco:rustic.birch.rocking_chair.name=Sillón mecedora de abedul
+tile.furnideco:rustic.jungle.rocking_chair.name=Sillón mecedora de jungla
+tile.furnideco:rustic.acacia.rocking_chair.name=Sillón mecedora de acacia
+tile.furnideco:rustic.dark_oak.rocking_chair.name=Sillón mecedora de roble oscuro
+tile.furnideco:rustic.crimson.rocking_chair.name=Sillón mecedora carmesí
+tile.furnideco:rustic.warped.rocking_chair.name=Sillón mecedora deformado
+tile.furnideco:rustic.cherry.rocking_chair.name=Sillón mecedora de cerezo
+tile.furnideco:rustic.bamboo.rocking_chair.name=Sillón mecedora de bambú
+tile.furnideco:rustic.mangrove.rocking_chair.name=Sillón mecedora de manglar
+tile.furnideco:rustic.oak.chair.name=Silla de roble
+tile.furnideco:rustic.spruce.chair.name=Silla de abeto
+tile.furnideco:rustic.birch.chair.name=Silla de abedul
+tile.furnideco:rustic.jungle.chair.name=Silla de jungla
+tile.furnideco:rustic.acacia.chair.name=Silla de acacia
+tile.furnideco:rustic.dark_oak.chair.name=Silla de roble oscuro
+tile.furnideco:rustic.crimson.chair.name=Silla carmesí
+tile.furnideco:rustic.warped.chair.name=Silla deformada
+tile.furnideco:rustic.cherry.chair.name=Silla de cerezo
+tile.furnideco:rustic.bamboo.chair.name=Silla de bambú
+tile.furnideco:rustic.mangrove.chair.name=Silla de manglar
+tile.furnideco:rustic.television.name=Televisión
+tile.furnideco:rustic.oak.coffee_table.name=Mesa de centro de roble
+tile.furnideco:rustic.spruce.coffee_table.name=Mesa de centro de abeto
+tile.furnideco:rustic.birch.coffee_table.name=Mesa de centro de abedul
+tile.furnideco:rustic.jungle.coffee_table.name=Mesa de centro de jungla
+tile.furnideco:rustic.acacia.coffee_table.name=Mesa de centro de acacia
+tile.furnideco:rustic.dark_oak.coffee_table.name=Mesa de centro de roble oscuro
+tile.furnideco:rustic.crimson.coffee_table.name=Mesa de centro carmesí
+tile.furnideco:rustic.warped.coffee_table.name=Mesa de centro deformada
+tile.furnideco:rustic.cherry.coffee_table.name=Mesa de centro de cerezo
+tile.furnideco:rustic.bamboo.coffee_table.name=Mesa de centro de bambú
+tile.furnideco:rustic.mangrove.coffee_table.name=Mesa de centro de manglar
+tile.furnideco:rustic.oak.cabinet.name=Armario de roble
+tile.furnideco:rustic.spruce.cabinet.name=Armario de abeto
+tile.furnideco:rustic.birch.cabinet.name=Armario de abedul
+tile.furnideco:rustic.jungle.cabinet.name=Armario de jungla
+tile.furnideco:rustic.acacia.cabinet.name=Armario de acacia
+tile.furnideco:rustic.dark_oak.cabinet.name=Armario de roble oscuro
+tile.furnideco:rustic.crimson.cabinet.name=Armario carmesí
+tile.furnideco:rustic.warped.cabinet.name=Armario deformado
+tile.furnideco:rustic.cherry.cabinet.name=Armario de cerezo
+tile.furnideco:rustic.bamboo.cabinet.name=Armario de bambú
+tile.furnideco:rustic.mangrove.cabinet.name=Armario de manglar
+tile.furnideco:rustic.oak.sofa.name=Sofá de roble
+tile.furnideco:rustic.spruce.sofa.name=Sofá de abeto
+tile.furnideco:rustic.birch.sofa.name=Sofá de abedul
+tile.furnideco:rustic.jungle.sofa.name=Sofá de jungla
+tile.furnideco:rustic.acacia.sofa.name=Sofá de acacia
+tile.furnideco:rustic.dark_oak.sofa.name=Sofá de roble oscuro
+tile.furnideco:rustic.crimson.sofa.name=Sofá carmesí
+tile.furnideco:rustic.warped.sofa.name=Sofá deformado
+tile.furnideco:rustic.cherry.sofa.name=Sofá de cerezo
+tile.furnideco:rustic.bamboo.sofa.name=Sofá de bambú
+tile.furnideco:rustic.mangrove.sofa.name=Sofá de manglar
+tile.furnideco:rustic.scroll.name=Pergamino
+tile.furnideco:rustic.fire_pit.name=Fogata
+tile.furnideco:rustic.globe.name=Globo
+tile.furnideco:rustic.mailbox.name=Buzón
+
+## Entidades
+entity.furnideco:seat.rocking_chair.name=Asiento mecedora
+entity.furnideco:seat.rustic_chair.name=Asiento silla
+entity.furnideco:seat.sofa.name=Asiento sofá
+entity.furnideco:seat.stool.name=Asiento taburete
+entity.furnideco:storage.name=Almacenamiento
+entity.furnideco:spawn_item.name=Generar ítem
+
+## Interacciones
+action.hint.exit.furnideco:seat.sofa=Salta para levantarte.
+action.hint.exit.furnideco:seat.stool=Salta para levantarte.
+action.hint.exit.furnideco:seat.rustic_chair=Salta para levantarte.
+action.hint.exit.furnideco:seat.rocking_chair=Salta para levantarte.
+
+## IU
+ui.cabinet.name=Armario

@@ -1,0 +1,102 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnideco:mailbox_entity",
+      "is_summonable": true,
+      "is_spawnable": false
+    },
+    "component_groups": {
+      "furnideco:despawn": {
+        "minecraft:instant_despawn": {
+          "remove_child_entities": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:nameable": {
+        "always_show": false,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:addrider": {
+        "entity_type": "furnideco:nametag_entity"
+      },
+      "minecraft:custom_hit_test": {
+        "hitboxes": [
+          {
+            "width": 0.35,
+            "height": 0.15,
+            "pivot": [
+              0,
+              0.5,
+              0
+            ]
+          }
+        ]
+      },
+      "minecraft:inventory": {
+        "container_type": "hopper",
+        "can_be_siphoned_from": false
+      },
+      "minecraft:type_family": {
+        "family": [
+          "furnideco",
+          "mailbox"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.0,
+        "height": 0.0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:environment_sensor": {
+        "triggers": [
+          {
+            "filters": {
+              "test": "in_block",
+              "subject": "self",
+              "operator": "==",
+              "value": "minecraft:air"
+            },
+            "event": "furnideco:despawn"
+          }
+        ]
+      },
+      "minecraft:rideable": {
+        "family_types": [
+          "mailbox"
+        ],
+        "pull_in_entities": false,
+        "rider_can_interact": false,
+        "seat_count": 1,
+        "seats": {
+          "lock_rider_rotation": 0,
+          "max_rider_count": 1,
+          "min_rider_count": 0,
+          "position": [
+            0,
+            0.45,
+            0
+          ],
+          "rotate_rider_by": 0
+        }
+      }
+    },
+    "events": {
+      "furnideco:despawn": {
+        "add": {
+          "component_groups": [
+            "furnideco:despawn"
+          ]
+        }
+      }
+    }
+  }
+}

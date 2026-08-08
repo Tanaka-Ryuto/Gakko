@@ -1,0 +1,722 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.rustic.curtain.untied",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                14,
+                6
+              ],
+              "size": [
+                16,
+                2,
+                2
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "name": "curtain",
+          "parent": "root",
+          "pivot": [
+            0,
+            14,
+            7
+          ],
+          "rotation": [
+            -5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                11,
+                7
+              ],
+              "size": [
+                16,
+                3,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    3
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                -8.05676,
+                5.88
+              ],
+              "size": [
+                8,
+                19,
+                0
+              ],
+              "pivot": [
+                -4,
+                1.19324,
+                7.05877
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    3
+                  ],
+                  "uv_size": [
+                    8,
+                    19
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "west",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                -7.95498,
+                5.90627
+              ],
+              "size": [
+                8,
+                19,
+                0
+              ],
+              "pivot": [
+                4,
+                1.54502,
+                5.90627
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    8,
+                    3
+                  ],
+                  "uv_size": [
+                    8,
+                    19
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "description": {
+        "identifier": "geometry.rustic.curtain.tied",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                14,
+                6
+              ],
+              "size": [
+                16,
+                2,
+                2
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "name": "curtain",
+          "parent": "root",
+          "pivot": [
+            0,
+            14,
+            7
+          ],
+          "rotation": [
+            -5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                11,
+                7
+              ],
+              "size": [
+                16,
+                3,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    32,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    3
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                -8.05676,
+                5.88
+              ],
+              "size": [
+                8,
+                19,
+                0
+              ],
+              "pivot": [
+                -4,
+                1.19324,
+                7.05877
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    32,
+                    3
+                  ],
+                  "uv_size": [
+                    8,
+                    19
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "west",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                -7.95498,
+                5.90627
+              ],
+              "size": [
+                8,
+                19,
+                0
+              ],
+              "pivot": [
+                4,
+                1.54502,
+                5.90627
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    40,
+                    3
+                  ],
+                  "uv_size": [
+                    8,
+                    19
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "description": {
+        "identifier": "geometry.rustic.curtain.tied.left",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                14,
+                6
+              ],
+              "size": [
+                16,
+                2,
+                2
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "name": "curtain",
+          "parent": "root",
+          "pivot": [
+            0,
+            14,
+            7
+          ],
+          "rotation": [
+            -5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                11,
+                7
+              ],
+              "size": [
+                16,
+                3,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    32,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    3
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                -8.05676,
+                5.88
+              ],
+              "size": [
+                8,
+                19,
+                0
+              ],
+              "pivot": [
+                -4,
+                1.19324,
+                7.05877
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    32,
+                    3
+                  ],
+                  "uv_size": [
+                    8,
+                    19
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "west",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "description": {
+        "identifier": "geometry.rustic.curtain.tied.right",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                14,
+                6
+              ],
+              "size": [
+                16,
+                2,
+                2
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "name": "curtain",
+          "parent": "root",
+          "pivot": [
+            0,
+            14,
+            7
+          ],
+          "rotation": [
+            -5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                11,
+                7
+              ],
+              "size": [
+                16,
+                3,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    32,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    3
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "west",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                -7.95498,
+                5.90627
+              ],
+              "size": [
+                8,
+                19,
+                0
+              ],
+              "pivot": [
+                4,
+                1.54502,
+                5.90627
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    40,
+                    3
+                  ],
+                  "uv_size": [
+                    8,
+                    19
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "description": {
+        "identifier": "geometry.rustic.curtain.tied.middle",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                14,
+                6
+              ],
+              "size": [
+                16,
+                2,
+                2
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "name": "curtain",
+          "parent": "root",
+          "pivot": [
+            0,
+            14,
+            7
+          ],
+          "rotation": [
+            -5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                11,
+                7
+              ],
+              "size": [
+                16,
+                3,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    32,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    3
+                  ],
+                  "material_instance": "curtain"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "west",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

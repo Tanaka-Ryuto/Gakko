@@ -1,0 +1,35 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnideco:rustic.mailbox"
+    },
+    "tags": [
+      "carpentry_table"
+    ],
+    "pattern": [
+      "##A",
+      "#B#",
+      " C "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "A": {
+        "item": "minecraft:wool",
+        "data": 14
+      },
+      "B": {
+        "item": "minecraft:iron_block"
+      },
+      "C": {
+        "item": "minecraft:planks"
+      }
+    },
+    "result": {
+      "item": "furnideco:rustic.mailbox",
+      "count": 1
+    }
+  }
+}
